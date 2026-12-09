@@ -25,39 +25,57 @@ TZNAME:ADT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fyha-u9-t11-20261205-slot1@teamlinkt-sync
-DTSTAMP:20261207T125708Z
-DTSTART;TZID=America/Moncton:20261205T090000
-DTEND;TZID=America/Moncton:20261205T100000
-SUMMARY:Blue Vipers vs Red Wings
+UID:fyha-u9-t11-20261212-slot1@teamlinkt-sync
+DTSTAMP:20261209T131804Z
+DTSTART;TZID=America/Moncton:20261212T090000
+DTEND;TZID=America/Moncton:20261212T100000
+SUMMARY:Blue Vipers vs Silver Rockets
 LOCATION:York Arena
 DESCRIPTION:FYHA U9 Ice Time (Confirmed). Source: https://leagues.teamlinkt.com/fyha/U9Division
 END:VEVENT
 BEGIN:VEVENT
-UID:fyha-u9-t11-20261206-slot1@teamlinkt-sync
-DTSTAMP:20261207T125708Z
-DTSTART;TZID=America/Moncton:20261206T070000
-DTEND;TZID=America/Moncton:20261206T080000
-SUMMARY:Blue Vipers vs Silver Rockets
-LOCATION:Willie O'Ree Place\, Cliffe Street\, Fredericton\, NB\, Canada
-DESCRIPTION:Rink 1 - FYHA U9 Ice Time (Confirmed). Source: https://leagues.teamlinkt.com/fyha/U9Division
-END:VEVENT
-BEGIN:VEVENT
-UID:fyha-u9-t11-20261212-slot1@teamlinkt-sync
-DTSTAMP:20261207T125708Z
-DTSTART;TZID=America/Moncton:20261212T090000
-DTEND;TZID=America/Moncton:20261212T100000
-SUMMARY:[TENTATIVE] Blue Vipers vs Silver Rockets
-LOCATION:York Arena
-DESCRIPTION:FYHA U9 Ice Time (Tentative). Source: https://leagues.teamlinkt.com/fyha/U9Division
-END:VEVENT
-BEGIN:VEVENT
 UID:fyha-u9-t11-20261213-slot1@teamlinkt-sync
-DTSTAMP:20261207T125708Z
+DTSTAMP:20261209T131804Z
 DTSTART;TZID=America/Moncton:20261213T070000
 DTEND;TZID=America/Moncton:20261213T080000
-SUMMARY:[TENTATIVE] Blue Vipers vs Seabeasts
+SUMMARY:Blue Vipers vs Seabeasts
+LOCATION:Grant-Harvey Centre
+DESCRIPTION:Olympic Rink - FYHA U9 Ice Time (Confirmed). Source: https://leagues.teamlinkt.com/fyha/U9Division
+END:VEVENT
+BEGIN:VEVENT
+UID:fyha-u9-t11-20261219-slot1@teamlinkt-sync
+DTSTAMP:20261209T131804Z
+DTSTART;TZID=America/Moncton:20261219T070000
+DTEND;TZID=America/Moncton:20261219T080000
+SUMMARY:[TENTATIVE] Blue Vipers vs Silver Rockets
 LOCATION:Grant-Harvey Centre
 DESCRIPTION:Olympic Rink - FYHA U9 Ice Time (Tentative). Source: https://leagues.teamlinkt.com/fyha/U9Division
+END:VEVENT
+BEGIN:VEVENT
+UID:fyha-u9-t11-20261220-slot1@teamlinkt-sync
+DTSTAMP:20261209T131804Z
+DTSTART;TZID=America/Moncton:20261220T070000
+DTEND;TZID=America/Moncton:20261220T080000
+SUMMARY:[TENTATIVE] Blue Vipers vs Creepers
+LOCATION:Grant-Harvey Centre
+DESCRIPTION:Olympic Rink - FYHA U9 Ice Time (Tentative). Source: https://leagues.teamlinkt.com/fyha/U9Division
+END:VEVENT
+BEGIN:VEVENT
+UID:fyha-u9-t11-20261222-slot1@teamlinkt-sync
+DTSTAMP:20261209T131804Z
+DTSTART;TZID=America/Moncton:20261222T143000
+DTEND;TZID=America/Moncton:20261222T153000
+SUMMARY:[TENTATIVE] Blue Vipers vs Hurricanes
+LOCATION:Grant-Harvey Centre
+DESCRIPTION:NHL Rink - FYHA U9 Ice Time (Tentative). Source: https://leagues.teamlinkt.com/fyha/U9Division
+END:VEVENT
+BEGIN:VEVENT
+UID:fyha-u9-t11-20261224-slot1@teamlinkt-sync
+DTSTAMP:20261209T131804Z
+DTSTART;TZID=America/Moncton:20261224T091500
+DTEND;TZID=America/Moncton:20261224T101500
+SUMMARY:[TENTATIVE] Blue Vipers vs Silver Rockets
+LOCATION:LBR
+DESCRIPTION:FYHA U9 Ice Time (Tentative). Source: https://leagues.teamlinkt.com/fyha/U9Division
 END:VEVENT
 END:VCALENDAR
